@@ -1,0 +1,15 @@
+&	FLD Files for use with Macromedia FLASH
+
+&FLDTYPE=easyFLV
+&FLDVersion=1.0
+
+&	Content Data
+
+&videoTitle=Steam Video Test
+&videoDescription=A quick test for easyFLV using the steam controller manufacturing video!
+&videoDate=16/10/2026
+&videoAuthor=skywal38
+
+&	Video path is relative to the website easyFLV is hosted on
+
+&videoFile=https://skywal38.github.io/Steam.flv
