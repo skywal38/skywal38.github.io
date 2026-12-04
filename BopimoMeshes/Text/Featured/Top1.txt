@@ -1,0 +1,45 @@
+&liveMessage=Connected
+
+
+
+&propThumb1=https://cdn.bopimo.com/renders/thumbnail/0b32d5fd-581a-4747-821e-b3dd14c82953.png
+&propTitle1=CRT TV
+&propID1=4552
+
+&propThumb2=https://cdn.bopimo.com/renders/thumbnail/248fe9d3-716d-47ba-8d99-209a7632563a.png
+&propTitle2=Lilypad
+&propID2=9695
+
+&propThumb3=https://cdn.bopimo.com/renders/thumbnail/60dcb4f3-fd20-4f93-9d56-b7f003d88f00.png
+&propTitle3=The Earth Revolving
+&propID3=4814
+
+&propThumb4=https://cdn.bopimo.com/renders/thumbnail/cfc9ebd3-bb74-41e9-99c7-31f05d2d3120.png
+&propTitle4=Thunder Bolt
+&propID4=9434
+
+&propThumb5=https://cdn.bopimo.com/renders/thumbnail/2dcf833b-ec39-4c54-aad4-78389419ad10.png
+&propTitle5=Exclamation Mark
+&propID5=6030
+
+
+
+&itemThumb1=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
+&itemTitle1=Unknown
+&itemID1=0000
+
+&itemThumb2=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
+&itemTitle2=Unknown
+&itemID2=0000
+
+&itemThumb3=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
+&itemTitle3=Unknown
+&itemID3=0000
+
+&itemThumb4=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
+&itemTitle4=Unknown
+&itemID4=0000
+
+&itemThumb5=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
+&itemTitle5=Unknown
+&itemID5=0000
