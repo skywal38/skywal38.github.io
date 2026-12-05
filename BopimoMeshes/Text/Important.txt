@@ -1,0 +1,4 @@
+&infoText=This service is not owned by "Bopimo!" and is not intended for use when your Bopimo! account is suspended or terminated.  This service uses images provided by Bopimo! (https://cdn.bopimo.com) and asset IDs for use with the Bopimo! website and Bopimo! Client
+All users must agree to the Bopimo! Terms of Service and Privacy Policy before use.
+Thanks to Bopimo! item designers and creators for creating these assets for use with Bopimo! and related services.
+Thanks for using, please check out my other Flash applications!
