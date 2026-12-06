@@ -2,42 +2,42 @@
 
 
 
-&itemThumb1=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&itemTitle1=Unknown
-&itemID1=0000
+&itemThumb1=https://cdn.bopimo.com/renders/thumbnail/5b993080-cffc-4826-a24d-f6eeb185c183.png
+&itemTitle1=Sword
+&itemID1=11
 
-&itemThumb2=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&itemTitle2=Unknown
-&itemID2=0000
+&itemThumb2=https://cdn.bopimo.com/renders/thumbnail/f3826804-e4f2-48f4-8775-aa9543dc676f.png
+&itemTitle2=Ghost Sword
+&itemID2=512
 
-&itemThumb3=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&itemTitle3=Unknown
-&itemID3=0000
+&itemThumb3=https://cdn.bopimo.com/renders/thumbnail/a4b2f7fa-63fb-4be0-9ff5-913d04e13c2d.png
+&itemTitle3=Gold Member's Sword
+&itemID3=24
 
-&itemThumb4=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&itemTitle4=Unknown
-&itemID4=0000
+&itemThumb4=https://cdn.bopimo.com/renders/thumbnail/84da7c24-afcf-4c39-a5ac-53b7b296be22.png
+&itemTitle4=Hatchet
+&itemID4=9701
 
-&itemThumb5=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&itemTitle5=Unknown
-&itemID5=0000
+&itemThumb5=https://cdn.bopimo.com/renders/thumbnail/b8c9b1c2-b312-4dcf-a41b-49b6cac5e441.png
+&itemTitle5=Ax
+&itemID5=9686
 
-&itemThumb6=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&itemTitle6=Unknown
-&itemID6=0000
+&itemThumb6=https://cdn.bopimo.com/renders/thumbnail/d4c16fff-f39f-4820-9e92-5499481ced25.png
+&itemTitle6=Gold Member's Pitchfork
+&itemID6=9489
 
-&itemThumb7=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&itemTitle7=Unknown
-&itemID7=0000
+&itemThumb7=https://cdn.bopimo.com/renders/thumbnail/11f7c5d3-89d2-43bf-b4fb-6421dd2e7be5.png
+&itemTitle7=Judge’s Gavel
+&itemID7=9700
 
-&itemThumb8=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&itemTitle8=Unknown
-&itemID8=0000
+&itemThumb8=https://cdn.bopimo.com/renders/thumbnail/c5d15b23-54c2-4715-81a3-428f96c2fd21.png
+&itemTitle8=Spirit Sceptre
+&itemID8=18
 
-&itemThumb9=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&itemTitle9=Unknown
-&itemID9=0000
+&itemThumb9=https://cdn.bopimo.com/renders/thumbnail/8d3fac7f-a3db-49fa-bd2e-95d2ec38ad92.png
+&itemTitle9=Wooden Cane Shaped Stick
+&itemID9=6429
 
-&itemThumb10=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&itemTitle10=Unknown
-&itemID10=0000
+&itemThumb10=https://cdn.bopimo.com/renders/thumbnail/80be4102-ee79-4884-997b-476f062082a1.png
+&itemTitle10=Bopsicle
+&itemID10=5779

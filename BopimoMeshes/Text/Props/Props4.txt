@@ -2,13 +2,13 @@
 
 
 
-&propThumb1=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&propTitle1=Unknown
-&propID1=0000
+&propThumb1=https://cdn.bopimo.com/renders/thumbnail/794c9f1b-e62c-490e-8304-bc426177f8b5.png
+&propTitle1=Candy Cane
+&propID1=2175
 
-&propThumb2=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&propTitle2=Unknown
-&propID2=0000
+&propThumb2=https://cdn.bopimo.com/renders/thumbnail/bd3d408a-2682-44a3-9e53-a968b9c4c658.png
+&propTitle2=Traditional Dinner Plate
+&propID2=6404
 
 &propThumb3=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
 &propTitle3=Unknown
