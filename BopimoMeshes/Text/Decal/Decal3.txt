@@ -2,29 +2,29 @@
 
 
 
-&declThumb1=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle1=Unknown
-&declID1=0000
+&declThumb1=https://cdn.bopimo.com/renders/thumbnail/a0225b3d-afe0-4239-850e-e14674df44bd.png
+&declTitle1=TWITTER LOGO
+&declID1=3820
 
-&declThumb2=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle2=Unknown
-&declID2=0000
+&declThumb2=https://cdn.bopimo.com/renders/thumbnail/8fc9633b-a98d-4c6b-854e-f9d79bfd3a5d.png
+&declTitle2=INSTAGRAM LOGO
+&declID2=3863
 
-&declThumb3=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle3=Unknown
-&declID3=0000
+&declThumb3=https://cdn.bopimo.com/renders/thumbnail/ea2f71da-3b9e-41db-a404-ebc1fd27d43a.png
+&declTitle3=FACEBOOK LOGO
+&declID3=3862
 
-&declThumb4=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle4=Unknown
-&declID4=0000
+&declThumb4=https://cdn.bopimo.com/renders/thumbnail/3fd870cd-24a5-4f9e-873a-9bc8615f25b1.png
+&declTitle4=NETFLIX LOGO
+&declID4=3861
 
-&declThumb5=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle5=Unknown
-&declID5=0000
+&declThumb5=https://cdn.bopimo.com/renders/thumbnail/ea977734-a1b2-4a93-8112-3ef0adaf6aac.png
+&declTitle5=YOUTUBE LOGO
+&declID5=3860
 
-&declThumb6=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle6=Unknown
-&declID6=0000
+&declThumb6=https://cdn.bopimo.com/renders/thumbnail/7352dffa-fa67-44bf-9c83-787de368ea8c.png
+&declTitle6=GOOGLE LOGO
+&declID6=3834
 
 &declThumb7=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
 &declTitle7=Unknown

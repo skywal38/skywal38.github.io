@@ -2,42 +2,42 @@
 
 
 
-&declThumb1=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle1=Unknown
-&declID1=0000
+&declThumb1=https://cdn.bopimo.com/renders/thumbnail/03ad6349-fe1d-4583-86f0-3947ebc8f00e.png
+&declTitle1=Almon
+&declID1=8027
 
-&declThumb2=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle2=Unknown
-&declID2=0000
+&declThumb2=https://cdn.bopimo.com/renders/thumbnail/8395e66e-e1a7-49d4-b219-f461fa10023e.png
+&declTitle2=toilet sign
+&declID2=9487
 
-&declThumb3=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle3=Unknown
-&declID3=0000
+&declThumb3=https://cdn.bopimo.com/renders/thumbnail/49538135-efb2-4a56-a5c0-97a3bc28708f.png
+&declTitle3=Nyan Cat
+&declID3=9419
 
-&declThumb4=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle4=Unknown
-&declID4=0000
+&declThumb4=https://cdn.bopimo.com/renders/thumbnail/2b808e15-bccc-401c-b762-e75141eb5aad.png
+&declTitle4=the thinker
+&declID4=7970
 
-&declThumb5=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle5=Unknown
-&declID5=0000
+&declThumb5=https://cdn.bopimo.com/renders/thumbnail/c239eba1-7a94-473a-9a50-5fec7f25fa2a.png
+&declTitle5=toilet
+&declID5=9493
 
-&declThumb6=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle6=Unknown
-&declID6=0000
+&declThumb6=https://cdn.bopimo.com/renders/thumbnail/1d18d896-ab4a-482c-a54c-c82656fd5ff0.png
+&declTitle6=bread
+&declID6=8895
 
-&declThumb7=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle7=Unknown
-&declID7=0000
+&declThumb7=https://cdn.bopimo.com/renders/thumbnail/b056cb0f-58e5-43a4-adea-2c39221db4ba.png
+&declTitle7=apple
+&declID7=8403
 
-&declThumb8=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle8=Unknown
-&declID8=0000
+&declThumb8=https://cdn.bopimo.com/renders/thumbnail/e198c5df-5c7c-4996-a55d-101faa8a618d.png
+&declTitle8=Donut
+&declID8=4418
 
-&declThumb9=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle9=Unknown
-&declID9=0000
+&declThumb9=https://cdn.bopimo.com/renders/thumbnail/28ec012e-1427-49ea-b0cf-157c7a7b0d80.png
+&declTitle9=LBP Arrow
+&declID9=4321
 
-&declThumb10=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle10=Unknown
-&declID10=0000
+&declThumb10=https://cdn.bopimo.com/renders/thumbnail/33b00213-cd24-43c8-a1c1-4c9686fe7975.png
+&declTitle10=Bad orange
+&declID10=4929

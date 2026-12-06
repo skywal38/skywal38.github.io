@@ -2,42 +2,42 @@
 
 
 
-&declThumb1=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle1=Unknown
-&declID1=0000
+&declThumb1=https://cdn.bopimo.com/renders/thumbnail/676978b0-d994-4fbc-a59a-4a6631f3ff0b.png
+&declTitle1=BOPIMO LOGO
+&declID1=3764
 
-&declThumb2=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle2=Unknown
-&declID2=0000
+&declThumb2=https://cdn.bopimo.com/renders/thumbnail/34efb018-eb43-4bfa-b1a1-e260cb8792ad.png
+&declTitle2=WIP
+&declID2=7650
 
-&declThumb3=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle3=Unknown
-&declID3=0000
+&declThumb3=https://cdn.bopimo.com/renders/thumbnail/129feeb5-daf6-4995-8400-f1dbfb68b06b.png
+&declTitle3=Start 2.0
+&declID3=6140
 
-&declThumb4=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle4=Unknown
-&declID4=0000
+&declThumb4=https://cdn.bopimo.com/renders/thumbnail/cf2c611c-a0eb-46f8-af0a-fe235897502f.png
+&declTitle4=Finish 2.0
+&declID4=6141
 
-&declThumb5=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle5=Unknown
-&declID5=0000
+&declThumb5=https://cdn.bopimo.com/renders/thumbnail/755a08dc-1d57-49e4-8e19-2992ab1da745.png
+&declTitle5=coin
+&declID5=3719
 
-&declThumb6=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle6=Unknown
-&declID6=0000
+&declThumb6=https://cdn.bopimo.com/renders/thumbnail/2094ab7f-4959-4ddc-8616-9b13b86cb64d.png
+&declTitle6=clock
+&declID6=5903
 
-&declThumb7=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle7=Unknown
-&declID7=0000
+&declThumb7=https://cdn.bopimo.com/renders/thumbnail/1a6b88be-199f-4b8c-8aa8-bc8ef05f2ba8.png
+&declTitle7=7/11 logo
+&declID7=6485
 
-&declThumb8=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle8=Unknown
-&declID8=0000
+&declThumb8=https://cdn.bopimo.com/renders/thumbnail/d12b9838-0cf2-4174-b031-6a41f23b8e9d.png
+&declTitle8=flappy bird
+&declID8=8113
 
-&declThumb9=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle9=Unknown
-&declID9=0000
+&declThumb9=https://cdn.bopimo.com/renders/thumbnail/178772be-dabb-41ae-8c49-bf079da01e48.png
+&declTitle9=AMONG US LOGO
+&declID9=3771
 
-&declThumb10=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&declTitle10=Unknown
-&declID10=0000
+&declThumb10=https://cdn.bopimo.com/renders/thumbnail/fee3842c-f5ca-437b-9f12-843977e9fbf2.png
+&declTitle10=LEGO LOGO
+&declID10=3821
