@@ -10,9 +10,9 @@
 &propTitle2=Traditional Dinner Plate
 &propID2=6404
 
-&propThumb3=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&propTitle3=Unknown
-&propID3=0000
+&propThumb3=https://cdn.bopimo.com/renders/thumbnail/233e687e-7458-420f-a8f2-6d492ffc2dc7.png
+&propTitle3=2nd Birthday Cake
+&propID3=9756
 
 &propThumb4=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
 &propTitle4=Unknown
