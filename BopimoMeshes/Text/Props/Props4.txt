@@ -14,9 +14,9 @@
 &propTitle3=2nd Birthday Cake
 &propID3=9756
 
-&propThumb4=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&propTitle4=Unknown
-&propID4=0000
+&propThumb4=https://cdn.bopimo.com/renders/thumbnail/59edfe2d-8501-4547-9015-a937a32099e9.png
+&propTitle4=Snowglobe
+&propID4=9783
 
 &propThumb5=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
 &propTitle5=Unknown
