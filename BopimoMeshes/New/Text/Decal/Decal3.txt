@@ -1,0 +1,43 @@
+&liveMessage=Connected
+
+
+
+&itemThumb1=https://cdn.bopimo.com/renders/thumbnail/a0225b3d-afe0-4239-850e-e14674df44bd.png
+&itemTitle1=TWITTER LOGO
+&itemID1=3820
+
+&itemThumb2=https://cdn.bopimo.com/renders/thumbnail/8fc9633b-a98d-4c6b-854e-f9d79bfd3a5d.png
+&itemTitle2=INSTAGRAM LOGO
+&itemID2=3863
+
+&itemThumb3=https://cdn.bopimo.com/renders/thumbnail/ea2f71da-3b9e-41db-a404-ebc1fd27d43a.png
+&itemTitle3=FACEBOOK LOGO
+&itemID3=3862
+
+&itemThumb4=https://cdn.bopimo.com/renders/thumbnail/3fd870cd-24a5-4f9e-873a-9bc8615f25b1.png
+&itemTitle4=NETFLIX LOGO
+&itemID4=3861
+
+&itemThumb5=https://cdn.bopimo.com/renders/thumbnail/ea977734-a1b2-4a93-8112-3ef0adaf6aac.png
+&itemTitle5=YOUTUBE LOGO
+&itemID5=3860
+
+&itemThumb6=https://cdn.bopimo.com/renders/thumbnail/7352dffa-fa67-44bf-9c83-787de368ea8c.png
+&itemTitle6=GOOGLE LOGO
+&itemID6=3834
+
+&itemThumb7=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
+&itemTitle7=Unknown
+&itemID7=0000
+
+&itemThumb8=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
+&itemTitle8=Unknown
+&itemID8=0000
+
+&itemThumb9=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
+&itemTitle9=Unknown
+&itemID9=0000
+
+&itemThumb10=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
+&itemTitle10=Unknown
+&itemID10=0000

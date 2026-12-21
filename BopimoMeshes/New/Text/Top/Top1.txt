@@ -1,0 +1,43 @@
+&liveMessage=Connected
+
+
+
+&itemThumb1=https://cdn.bopimo.com/renders/thumbnail/0b32d5fd-581a-4747-821e-b3dd14c82953.png
+&itemTitle1=CRT TV
+&itemID1=4552
+
+&itemThumb2=https://cdn.bopimo.com/renders/thumbnail/248fe9d3-716d-47ba-8d99-209a7632563a.png
+&itemTitle2=Lilypad
+&itemID2=9695
+
+&itemThumb3=https://cdn.bopimo.com/renders/thumbnail/60dcb4f3-fd20-4f93-9d56-b7f003d88f00.png
+&itemTitle3=The Earth Revolving
+&itemID3=4814
+
+&itemThumb4=https://cdn.bopimo.com/renders/thumbnail/cfc9ebd3-bb74-41e9-99c7-31f05d2d3120.png
+&itemTitle4=Thunder Bolt
+&itemID4=9434
+
+&itemThumb5=https://cdn.bopimo.com/renders/thumbnail/2dcf833b-ec39-4c54-aad4-78389419ad10.png
+&itemTitle5=Exclamation Mark
+&itemID5=6030
+
+&itemThumb6=https://cdn.bopimo.com/renders/thumbnail/5b993080-cffc-4826-a24d-f6eeb185c183.png
+&itemTitle6=Sword
+&itemID6=11
+
+&itemThumb7=https://cdn.bopimo.com/renders/thumbnail/f3826804-e4f2-48f4-8775-aa9543dc676f.png
+&itemTitle7=Ghost Sword
+&itemID7=512
+
+&itemThumb8=https://cdn.bopimo.com/renders/thumbnail/a4b2f7fa-63fb-4be0-9ff5-913d04e13c2d.png
+&itemTitle8=Gold Member's Sword
+&itemID8=24
+
+&itemThumb9=https://cdn.bopimo.com/renders/thumbnail/84da7c24-afcf-4c39-a5ac-53b7b296be22.png
+&itemTitle9=Hatchet
+&itemID9=9701
+
+&itemThumb10=https://cdn.bopimo.com/renders/thumbnail/b8c9b1c2-b312-4dcf-a41b-49b6cac5e441.png
+&itemTitle10=Ax
+&itemID10=9686

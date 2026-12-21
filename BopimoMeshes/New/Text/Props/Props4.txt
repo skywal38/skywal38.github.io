@@ -1,0 +1,43 @@
+&liveMessage=Connected
+
+
+
+&itemThumb1=https://cdn.bopimo.com/renders/thumbnail/794c9f1b-e62c-490e-8304-bc426177f8b5.png
+&itemTitle1=Candy Cane
+&itemID1=2175
+
+&itemThumb2=https://cdn.bopimo.com/renders/thumbnail/bd3d408a-2682-44a3-9e53-a968b9c4c658.png
+&itemTitle2=Traditional Dinner Plate
+&itemID2=6404
+
+&itemThumb3=https://cdn.bopimo.com/renders/thumbnail/233e687e-7458-420f-a8f2-6d492ffc2dc7.png
+&itemTitle3=2nd Birthday Cake
+&itemID3=9756
+
+&itemThumb4=https://cdn.bopimo.com/renders/thumbnail/59edfe2d-8501-4547-9015-a937a32099e9.png
+&itemTitle4=Snowglobe
+&itemID4=9783
+
+&itemThumb5=https://cdn.bopimo.com/renders/thumbnail/e569e9f0-9df4-484a-91d5-b17107af6dbc.png
+&itemTitle5=Brain Freeze
+&itemID5=9798
+
+&itemThumb6=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
+&itemTitle6=Unknown
+&itemID6=0000
+
+&itemThumb7=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
+&itemTitle7=Unknown
+&itemID7=0000
+
+&itemThumb8=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
+&itemTitle8=Unknown
+&itemID8=0000
+
+&itemThumb9=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
+&itemTitle9=Unknown
+&itemID9=0000
+
+&itemThumb10=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
+&itemTitle10=Unknown
+&itemID10=0000
