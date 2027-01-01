@@ -22,22 +22,22 @@
 &itemTitle5=Brain Freeze
 &itemID5=9798
 
-&itemThumb6=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&itemTitle6=Unknown
-&itemID6=0000
+&itemThumb6=https://cdn.bopimo.com/renders/thumbnail/8b8ffebe-5a6d-426c-b4fe-7d547bd40b28.png
+&itemTitle6=Icicle Wings
+&itemID6=9386
 
-&itemThumb7=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&itemTitle7=Unknown
-&itemID7=0000
+&itemThumb7=https://cdn.bopimo.com/renders/thumbnail/4e591d62-c65b-4d76-aa0e-775ccfc9b53c.png
+&itemTitle7=Icicle spikes
+&itemID7=9835
 
-&itemThumb8=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&itemTitle8=Unknown
-&itemID8=0000
+&itemThumb8=https://cdn.bopimo.com/renders/thumbnail/14eb5df3-1427-40e0-83c8-4168e21a8acf.png
+&itemTitle8=Snow Aura
+&itemID8=9837
 
-&itemThumb9=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&itemTitle9=Unknown
-&itemID9=0000
+&itemThumb9=https://cdn.bopimo.com/renders/thumbnail/075e3720-d3fe-4436-b32b-ce43928c0400.png
+&itemTitle9=Bell earings
+&itemID9=9838
 
-&itemThumb10=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&itemTitle10=Unknown
-&itemID10=0000
+&itemThumb10=https://cdn.bopimo.com/renders/thumbnail/126a2851-8eb0-4460-b68c-90ae935faae7.png
+&itemTitle10=North's pole
+&itemID10=9841

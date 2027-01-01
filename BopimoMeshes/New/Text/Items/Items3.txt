@@ -22,13 +22,13 @@
 &itemTitle5=Bone Scythe
 &itemID5=6300
 
-&itemThumb6=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&itemTitle6=Unknown
-&itemID6=0000
+&itemThumb6=https://cdn.bopimo.com/renders/thumbnail/10d58829-e7a2-4462-92d8-12893eb3d4a3.png
+&itemTitle6=Toy Hammer
+&itemID6=9839
 
-&itemThumb7=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
-&itemTitle7=Unknown
-&itemID7=0000
+&itemThumb7=https://cdn.bopimo.com/renders/thumbnail/c26b4752-6826-4620-b688-07a3a72a2681.png
+&itemTitle7=The Imperial Ice-lord’s Scythe
+&itemID7=9834
 
 &itemThumb8=https://cdn.bopimo.com/static/images/game-thumbnail-pending.png
 &itemTitle8=Unknown
